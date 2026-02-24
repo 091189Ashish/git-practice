@@ -1,0 +1,14 @@
+name: First CI Pipeline by Ashish
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say Hello
+        run: echo "Hello DevOps Pipeline is working"
+
