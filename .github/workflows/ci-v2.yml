@@ -1,0 +1,26 @@
+name: CI Pipeline v2 Ashish
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Show system info
+        run: |
+          echo "User: $(whoami)"
+          echo "OS info:"
+          uname -a
+
+      - name: Dummy build step
+        run: |
+          echo "Building project..."
+          sleep 2
+          echo "Build completed successfully"
